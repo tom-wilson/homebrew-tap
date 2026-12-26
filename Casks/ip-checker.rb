@@ -1,6 +1,6 @@
 cask "ip-checker" do
-  version "1.0.0"
-  sha256 "3cd11892b6f4f2920c36f763c2139c6e90ca6f48cc0478833c8ab0d8a08ecdae"
+  version "1.1.0"
+  sha256 "b09977b69ff1bd09686bc3ce3de5eb9b3ac349e56a38311e2a841e5c5e248530"
 
   url "https://downloads.ipchecker.app/ip-checker-#{version}.zip"
   name "IP Checker"
